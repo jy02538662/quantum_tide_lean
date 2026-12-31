@@ -1,5 +1,7 @@
 # quantum_tide_lean
 
+[![Lean Action CI](https://github.com/jy02538662/quantum_tide_lean/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/jy02538662/quantum_tide_lean/actions/workflows/lean_action_ci.yml)
+
 量子潮水理论的 Lean 4 形式化验证项目。按 vault 路线图 [[Lean形式化验证路线图（分模块·从数学核心到物理骨架）]] 分模块推进，每个模块独立成仓、独立发布（Zenodo DOI）。
 
 ## 工具链
@@ -34,3 +36,7 @@
 
 - `QuantumTideLean/` 模块文件（`W1_S3Conjugacy` / `W2_SpectralIdentity` / `M1_Kramers` / …）
 - 命名约定与 vault 路线图 §四对齐（模块名 ↔ 源脚本名）
+
+## 许可
+
+MIT License（见 LICENSE）——代码与证明自由使用 / 修改 / 再发布，保留版权声明即可。依赖的 mathlib 是 Apache-2.0，本仓库只 import 不复制其代码，两许可兼容；若未来把引理递 Mathlib PR，该部分按 mathlib 的 Apache-2.0 单独授权。
