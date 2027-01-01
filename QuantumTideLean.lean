@@ -1,8 +1,10 @@
 import QuantumTideLean.Basic
 import QuantumTideLean.W1_S3Conjugacy
 import QuantumTideLean.W2_SpectralIdentity
+import QuantumTideLean.W3_RhoColor
 import QuantumTideLean.M1_Kramers
 import QuantumTideLean.M2_SelfDual
 import QuantumTideLean.M2_Strong
 import QuantumTideLean.M3_C2zParity
 import QuantumTideLean.M3_Weight
+import QuantumTideLean.M16_SMContentUniqueness
