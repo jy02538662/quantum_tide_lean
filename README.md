@@ -4,6 +4,8 @@
 
 Lean 4 formal verification for the **Quantum Tide Theory** (量子潮水理论). Modules follow the vault roadmap and are compiled independently, each released separately (Zenodo DOI).
 
+> **Entry point**: the full map of the theory — all 93 Zenodo records and the six code repositories — is the [Quantum Tide Theory 3.0 Preprint Navigation Guide](https://doi.org/10.5281/zenodo.25871357) (DOI 10.5281/zenodo.25871357).
+
 > **Status (2026-01-01)**: three signature theorems — **M1 intrinsic Kramers even multiplicity**, **M3 C₂(z) even-m selection rule**, **M16 Standard-Model one-generation content uniqueness (a new theorem)** — plus three warm-ups (W1/W2/W3) all pass the Lean 4 kernel. `lake build`: **18,469 jobs, all green, zero warnings, zero `sorry`**. Per the roadmap §3, closing M16 marks the Lean main line "essentially done"; the remaining budget shifts to the experimental-group interface and mathematical review.
 
 ## Toolchain
