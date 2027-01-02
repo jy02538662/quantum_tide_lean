@@ -2,7 +2,7 @@
 
 [![Lean Action CI](https://github.com/jy02538662/quantum_tide_lean/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/jy02538662/quantum_tide_lean/actions/workflows/lean_action_ci.yml)
 
-Lean 4 formal verification for the **Quantum Tide Theory** (量子潮水理论). Modules follow the vault roadmap and are compiled independently, each released separately (Zenodo DOI).
+Lean 4 formal verification for the **Quantum Tide Theory**. Modules follow the formalization roadmap and are compiled independently, each released separately (Zenodo DOI).
 
 > **Entry point**: the full map of the theory — all 93 Zenodo records and the six code repositories — is the [Quantum Tide Theory 3.0 Preprint Navigation Guide](https://doi.org/10.5281/zenodo.25871357) (DOI 10.5281/zenodo.25871357).
 
@@ -57,7 +57,7 @@ Build: `lake build` (18,469 jobs, all green, zero warnings, zero `sorry`). Modul
   - `M3_C2zParity.lean` (C₂ definition + inversion selection rule)
   - `M3_Weight.lean` (S¹ weights + even-m selection rule)
   - `M16_SMContentUniqueness.lean` (SM content uniqueness, two-layer model)
-- Naming convention aligned with the vault roadmap §4 (module names ↔ source script names)
+- Naming convention aligned with the formalization roadmap §4 (module names ↔ source script names)
 
 ## License
 
